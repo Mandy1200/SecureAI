@@ -1,10 +1,4 @@
-[![OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/projects/5836/badge)](https://bestpractices.coreinfrastructure.org/projects/5836)
 
-# SecureAI
-<p align="center">
-  <img src="docs/images/logo with text.jpg?raw=true" width="467" title="SecureAI logo">
-</p>
-<br />
 
 A toolkit for tools and techniques related to the privacy and compliance of AI models.
 
